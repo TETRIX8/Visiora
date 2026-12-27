@@ -1,3 +1,11 @@
+# Visiora
+
+Сохранил проект Visiora для создания изображений по текстовому описанию. Ниже — интерфейс и документация авторов.
+
+Исходный репозиторий — [Kandariarjun07/Visiora](https://github.com/Kandariarjun07/Visiora).
+
+`#изображения` `#генерация` `#веб`
+
 # 🎨 Visiora - AI Image Generator
 
 > **Transform your imagination into stunning visuals with the power of AI**
